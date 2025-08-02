@@ -1,0 +1,61 @@
+[
+  {
+    "test_name": "UART_TX_RX_10B",
+    "input_bytes": [
+      18,
+      164,
+      167,
+      117,
+      124,
+      96,
+      200,
+      174,
+      142,
+      251
+    ],
+    "pass": true,
+    "notes": ""
+  },
+  {
+    "test_name": "UART_TX_RX_BASIC",
+    "input_bytes": [
+      "0x49",
+      "0x20",
+      "0x5f",
+      "0xc8",
+      "0xaf",
+      "0xe",
+      "0x7f",
+      "0x36",
+      "0x51",
+      "0x80"
+    ],
+    "pass": true,
+    "notes": ""
+  },
+  {
+    "test_name": "UART_PROTOCOL_STOP_BIT",
+    "input_bytes": [
+      "0xe3",
+      "0xfd",
+      "0xd3",
+      "0xbc",
+      "0x74",
+      "0xef",
+      "0x5c",
+      "0xc6",
+      "0xeb",
+      "0xeb"
+    ],
+    "pass": true,
+    "notes": "Stop bit issue observed"
+  },
+  {
+    "test_name": "UART_FIXED_0xF0",
+    "input_bytes": [
+      "0xf0"
+    ],
+    "pass": true,
+    "notes": ""
+  }
+]

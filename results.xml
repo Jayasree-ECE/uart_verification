@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1754125896" />
+    <testcase name="test_uart6_fixed_ff" classname="test_uart6_fixed_ff" file="/home/jayasree/shakti_verification/uart_debug/test_uart6_fixed_ff.py" lineno="4" time="0.04336690902709961" sim_time_ns="868100.001" ratio_time="20017566.860887684" />
+  </testsuite>
+</testsuites>

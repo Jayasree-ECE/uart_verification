@@ -1,0 +1,2 @@
+Test Name,Input Bytes,Pass,Notes
+UART_TX_RX_10B,12 A4 A7 75 7C 60 C8 AE 8E FB,True,
